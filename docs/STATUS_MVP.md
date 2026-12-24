@@ -36,3 +36,11 @@ Total aproximado: 9–16 dias úteis de foco, sem incluir espera por feedback ex
 ## Estratégia
 
 Publicar o código como work in progress pode ser útil para portfólio e colaboração. Não anunciar maturidade de produção. A primeira versão distribuível deve ser 0.1.0 experimental, com as garantias e limites explicitamente documentados. A release está condicionada aos critérios P0.
+
+## Atualização — candidato 0.1.0-beta.1
+
+- Implementação: limites configuráveis, extração mais conservadora, rejeição de arredondamento fracionário para inteiro, envelopes e transformações inválidos, diagnósticos sem paths dinâmicos, histórico de tentativas e exaustão.
+- Testes locais: 268 testes, incluindo 1.000 pares determinísticos de JSON válido/truncado. Corpus de produção e holdout independente continuam pendentes.
+- Empacotamento: exports ESM/CJS, declarations, dependência Ajv e peer Zod opcional. Benchmarks não integram o pacote publicado.
+- Licença MIT adicionada; CI e publish manual configurados no código. Publicação requer autenticação/ownership no NPM e CI verificada.
+- A versão é beta, não uma promessa de estabilidade de produção. Ainda não há auditoria independente, benchmark completo de payloads maiores, nem validação real com modelos de IA.

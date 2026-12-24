@@ -1,27 +1,122 @@
 {
-  "name": "structguard-poc",
-  "version": "0.0.1",
-  "description": "Private experimental structured-output integrity prototype",
-  "main": "dist/src/index.js",
+  "name": "structguard",
+  "version": "0.1.0-beta.1",
+  "description": "Provider-aware, fail-closed validation and safe repair of structured AI outputs",
+  "main": "./dist/cjs/index.js",
   "scripts": {
-    "test": "npm run build && node --test dist/tests/test.js",
-    "build": "tsc",
-    "bench": "npm run build && node dist/tests/bench.js"
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "tsc && node --test dist/tests/test.js dist/tests/hardening.js",
+    "bench": "tsc && node dist/tests/bench.js",
+    "pack:check": "npm run build && node scripts/pack-check.mjs",
+    "prepack": "npm run build"
   },
-  "keywords": [],
-  "author": "",
-  "license": "UNLICENSED",
+  "keywords": [
+    "llm",
+    "json",
+    "schema",
+    "validation",
+    "structured-output",
+    "typescript",
+    "ai"
+  ],
+  "author": "Arthur Gonçalves Barboza",
+  "license": "MIT",
   "type": "commonjs",
   "devDependencies": {
     "@types/node": "26.6.12",
-    "typescript": "7.1.2"
-  },
-  "dependencies": {
-    "ajv": "8.20.0",
+    "typescript": "7.1.2",
     "jsonrepair": "3.15.0",
     "llm-json-repair": "0.1.11",
     "zod": "4.6.7"
   },
-  "private": true,
-  "types": "dist/src/index.d.ts"
+  "dependencies": {
+    "ajv": "8.20.0"
+  },
+  "private": false,
+  "types": "./dist/cjs/index.d.ts",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DevArthurBarboza/structguard.git"
+  },
+  "homepage": "https://github.com/DevArthurBarboza/structguard#readme",
+  "bugs": {
+    "url": "https://github.com/DevArthurBarboza/structguard/issues"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "module": "./dist/esm/index.js",
+  "files": [
+    "dist/cjs",
+    "dist/esm",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/esm/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/cjs/index.d.ts",
+        "default": "./dist/cjs/index.js"
+      }
+    },
+    "./core": {
+      "import": {
+        "types": "./dist/esm/core.d.ts",
+        "default": "./dist/esm/core.js"
+      },
+      "require": {
+        "types": "./dist/cjs/core.d.ts",
+        "default": "./dist/cjs/core.js"
+      }
+    },
+    "./json-schema": {
+      "import": {
+        "types": "./dist/esm/ajv.d.ts",
+        "default": "./dist/esm/ajv.js"
+      },
+      "require": {
+        "types": "./dist/cjs/ajv.d.ts",
+        "default": "./dist/cjs/ajv.js"
+      }
+    },
+    "./zod": {
+      "import": {
+        "types": "./dist/esm/zod.d.ts",
+        "default": "./dist/esm/zod.js"
+      },
+      "require": {
+        "types": "./dist/cjs/zod.d.ts",
+        "default": "./dist/cjs/zod.js"
+      }
+    },
+    "./adapters/anthropic": {
+      "import": {
+        "types": "./dist/esm/anthropic.d.ts",
+        "default": "./dist/esm/anthropic.js"
+      },
+      "require": {
+        "types": "./dist/cjs/anthropic.d.ts",
+        "default": "./dist/cjs/anthropic.js"
+      }
+    }
+  },
+  "peerDependencies": {
+    "zod": "^4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "zod": {
+      "optional": true
+    }
+  },
+  "publishConfig": {
+    "access": "public",
+    "tag": "beta"
+  }
 }
