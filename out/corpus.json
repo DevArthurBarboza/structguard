@@ -1,0 +1,1997 @@
+[
+  {
+    "id": "valid-0",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-0\",\"stock\":0,\"price\":0.25}",
+    "expected": {
+      "sku": "SKU-0",
+      "stock": 0,
+      "price": 0.25
+    }
+  },
+  {
+    "id": "valid-1",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-1\",\"stock\":1,\"price\":1.25}",
+    "expected": {
+      "sku": "SKU-1",
+      "stock": 1,
+      "price": 1.25
+    }
+  },
+  {
+    "id": "valid-2",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-2\",\"stock\":2,\"price\":2.25}",
+    "expected": {
+      "sku": "SKU-2",
+      "stock": 2,
+      "price": 2.25
+    }
+  },
+  {
+    "id": "valid-3",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-3\",\"stock\":3,\"price\":3.25}",
+    "expected": {
+      "sku": "SKU-3",
+      "stock": 3,
+      "price": 3.25
+    }
+  },
+  {
+    "id": "valid-4",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-4\",\"stock\":4,\"price\":4.25}",
+    "expected": {
+      "sku": "SKU-4",
+      "stock": 4,
+      "price": 4.25
+    }
+  },
+  {
+    "id": "valid-5",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-5\",\"stock\":5,\"price\":5.25}",
+    "expected": {
+      "sku": "SKU-5",
+      "stock": 5,
+      "price": 5.25
+    }
+  },
+  {
+    "id": "valid-6",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-6\",\"stock\":6,\"price\":6.25}",
+    "expected": {
+      "sku": "SKU-6",
+      "stock": 6,
+      "price": 6.25
+    }
+  },
+  {
+    "id": "valid-7",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-7\",\"stock\":7,\"price\":7.25}",
+    "expected": {
+      "sku": "SKU-7",
+      "stock": 7,
+      "price": 7.25
+    }
+  },
+  {
+    "id": "valid-8",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-8\",\"stock\":8,\"price\":8.25}",
+    "expected": {
+      "sku": "SKU-8",
+      "stock": 8,
+      "price": 8.25
+    }
+  },
+  {
+    "id": "valid-9",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-9\",\"stock\":9,\"price\":9.25}",
+    "expected": {
+      "sku": "SKU-9",
+      "stock": 9,
+      "price": 9.25
+    }
+  },
+  {
+    "id": "valid-10",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-10\",\"stock\":10,\"price\":10.25}",
+    "expected": {
+      "sku": "SKU-10",
+      "stock": 10,
+      "price": 10.25
+    }
+  },
+  {
+    "id": "valid-11",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-11\",\"stock\":11,\"price\":11.25}",
+    "expected": {
+      "sku": "SKU-11",
+      "stock": 11,
+      "price": 11.25
+    }
+  },
+  {
+    "id": "valid-12",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-12\",\"stock\":12,\"price\":12.25}",
+    "expected": {
+      "sku": "SKU-12",
+      "stock": 12,
+      "price": 12.25
+    }
+  },
+  {
+    "id": "valid-13",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-13\",\"stock\":13,\"price\":13.25}",
+    "expected": {
+      "sku": "SKU-13",
+      "stock": 13,
+      "price": 13.25
+    }
+  },
+  {
+    "id": "valid-14",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-14\",\"stock\":14,\"price\":14.25}",
+    "expected": {
+      "sku": "SKU-14",
+      "stock": 14,
+      "price": 14.25
+    }
+  },
+  {
+    "id": "valid-15",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-15\",\"stock\":15,\"price\":15.25}",
+    "expected": {
+      "sku": "SKU-15",
+      "stock": 15,
+      "price": 15.25
+    }
+  },
+  {
+    "id": "valid-16",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-16\",\"stock\":16,\"price\":16.25}",
+    "expected": {
+      "sku": "SKU-16",
+      "stock": 16,
+      "price": 16.25
+    }
+  },
+  {
+    "id": "valid-17",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-17\",\"stock\":17,\"price\":17.25}",
+    "expected": {
+      "sku": "SKU-17",
+      "stock": 17,
+      "price": 17.25
+    }
+  },
+  {
+    "id": "valid-18",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-18\",\"stock\":18,\"price\":18.25}",
+    "expected": {
+      "sku": "SKU-18",
+      "stock": 18,
+      "price": 18.25
+    }
+  },
+  {
+    "id": "valid-19",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-19\",\"stock\":19,\"price\":19.25}",
+    "expected": {
+      "sku": "SKU-19",
+      "stock": 19,
+      "price": 19.25
+    }
+  },
+  {
+    "id": "valid-20",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-20\",\"stock\":20,\"price\":20.25}",
+    "expected": {
+      "sku": "SKU-20",
+      "stock": 20,
+      "price": 20.25
+    }
+  },
+  {
+    "id": "valid-21",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-21\",\"stock\":21,\"price\":21.25}",
+    "expected": {
+      "sku": "SKU-21",
+      "stock": 21,
+      "price": 21.25
+    }
+  },
+  {
+    "id": "valid-22",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-22\",\"stock\":22,\"price\":22.25}",
+    "expected": {
+      "sku": "SKU-22",
+      "stock": 22,
+      "price": 22.25
+    }
+  },
+  {
+    "id": "valid-23",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-23\",\"stock\":23,\"price\":23.25}",
+    "expected": {
+      "sku": "SKU-23",
+      "stock": 23,
+      "price": 23.25
+    }
+  },
+  {
+    "id": "valid-24",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-24\",\"stock\":24,\"price\":24.25}",
+    "expected": {
+      "sku": "SKU-24",
+      "stock": 24,
+      "price": 24.25
+    }
+  },
+  {
+    "id": "valid-25",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-25\",\"stock\":25,\"price\":25.25}",
+    "expected": {
+      "sku": "SKU-25",
+      "stock": 25,
+      "price": 25.25
+    }
+  },
+  {
+    "id": "valid-26",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-26\",\"stock\":26,\"price\":26.25}",
+    "expected": {
+      "sku": "SKU-26",
+      "stock": 26,
+      "price": 26.25
+    }
+  },
+  {
+    "id": "valid-27",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-27\",\"stock\":27,\"price\":27.25}",
+    "expected": {
+      "sku": "SKU-27",
+      "stock": 27,
+      "price": 27.25
+    }
+  },
+  {
+    "id": "valid-28",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-28\",\"stock\":28,\"price\":28.25}",
+    "expected": {
+      "sku": "SKU-28",
+      "stock": 28,
+      "price": 28.25
+    }
+  },
+  {
+    "id": "valid-29",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-29\",\"stock\":29,\"price\":29.25}",
+    "expected": {
+      "sku": "SKU-29",
+      "stock": 29,
+      "price": 29.25
+    }
+  },
+  {
+    "id": "valid-30",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-30\",\"stock\":30,\"price\":30.25}",
+    "expected": {
+      "sku": "SKU-30",
+      "stock": 30,
+      "price": 30.25
+    }
+  },
+  {
+    "id": "valid-31",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-31\",\"stock\":31,\"price\":31.25}",
+    "expected": {
+      "sku": "SKU-31",
+      "stock": 31,
+      "price": 31.25
+    }
+  },
+  {
+    "id": "valid-32",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-32\",\"stock\":32,\"price\":32.25}",
+    "expected": {
+      "sku": "SKU-32",
+      "stock": 32,
+      "price": 32.25
+    }
+  },
+  {
+    "id": "valid-33",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-33\",\"stock\":33,\"price\":33.25}",
+    "expected": {
+      "sku": "SKU-33",
+      "stock": 33,
+      "price": 33.25
+    }
+  },
+  {
+    "id": "valid-34",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-34\",\"stock\":34,\"price\":34.25}",
+    "expected": {
+      "sku": "SKU-34",
+      "stock": 34,
+      "price": 34.25
+    }
+  },
+  {
+    "id": "valid-35",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-35\",\"stock\":35,\"price\":35.25}",
+    "expected": {
+      "sku": "SKU-35",
+      "stock": 35,
+      "price": 35.25
+    }
+  },
+  {
+    "id": "valid-36",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-36\",\"stock\":36,\"price\":36.25}",
+    "expected": {
+      "sku": "SKU-36",
+      "stock": 36,
+      "price": 36.25
+    }
+  },
+  {
+    "id": "valid-37",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-37\",\"stock\":37,\"price\":37.25}",
+    "expected": {
+      "sku": "SKU-37",
+      "stock": 37,
+      "price": 37.25
+    }
+  },
+  {
+    "id": "valid-38",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-38\",\"stock\":38,\"price\":38.25}",
+    "expected": {
+      "sku": "SKU-38",
+      "stock": 38,
+      "price": 38.25
+    }
+  },
+  {
+    "id": "valid-39",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-39\",\"stock\":39,\"price\":39.25}",
+    "expected": {
+      "sku": "SKU-39",
+      "stock": 39,
+      "price": 39.25
+    }
+  },
+  {
+    "id": "valid-40",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-40\",\"stock\":40,\"price\":40.25}",
+    "expected": {
+      "sku": "SKU-40",
+      "stock": 40,
+      "price": 40.25
+    }
+  },
+  {
+    "id": "valid-41",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-41\",\"stock\":41,\"price\":41.25}",
+    "expected": {
+      "sku": "SKU-41",
+      "stock": 41,
+      "price": 41.25
+    }
+  },
+  {
+    "id": "valid-42",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-42\",\"stock\":42,\"price\":42.25}",
+    "expected": {
+      "sku": "SKU-42",
+      "stock": 42,
+      "price": 42.25
+    }
+  },
+  {
+    "id": "valid-43",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-43\",\"stock\":43,\"price\":43.25}",
+    "expected": {
+      "sku": "SKU-43",
+      "stock": 43,
+      "price": 43.25
+    }
+  },
+  {
+    "id": "valid-44",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-44\",\"stock\":44,\"price\":44.25}",
+    "expected": {
+      "sku": "SKU-44",
+      "stock": 44,
+      "price": 44.25
+    }
+  },
+  {
+    "id": "valid-45",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-45\",\"stock\":45,\"price\":45.25}",
+    "expected": {
+      "sku": "SKU-45",
+      "stock": 45,
+      "price": 45.25
+    }
+  },
+  {
+    "id": "valid-46",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-46\",\"stock\":46,\"price\":46.25}",
+    "expected": {
+      "sku": "SKU-46",
+      "stock": 46,
+      "price": 46.25
+    }
+  },
+  {
+    "id": "valid-47",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-47\",\"stock\":47,\"price\":47.25}",
+    "expected": {
+      "sku": "SKU-47",
+      "stock": 47,
+      "price": 47.25
+    }
+  },
+  {
+    "id": "valid-48",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-48\",\"stock\":48,\"price\":48.25}",
+    "expected": {
+      "sku": "SKU-48",
+      "stock": 48,
+      "price": 48.25
+    }
+  },
+  {
+    "id": "valid-49",
+    "category": "valid",
+    "input": "{\"sku\":\"SKU-49\",\"stock\":49,\"price\":49.25}",
+    "expected": {
+      "sku": "SKU-49",
+      "stock": 49,
+      "price": 49.25
+    }
+  },
+  {
+    "id": "extraction-0",
+    "category": "extraction",
+    "input": "```json\n{\"sku\":\"SKU-0\",\"stock\":0,\"price\":0.25}\n```",
+    "expected": {
+      "sku": "SKU-0",
+      "stock": 0,
+      "price": 0.25
+    }
+  },
+  {
+    "id": "extraction-1",
+    "category": "extraction",
+    "input": "Resultado: {\"sku\":\"SKU-1\",\"stock\":1,\"price\":1.25} Obrigado.",
+    "expected": {
+      "sku": "SKU-1",
+      "stock": 1,
+      "price": 1.25
+    }
+  },
+  {
+    "id": "extraction-2",
+    "category": "extraction",
+    "input": "```json\n{\"sku\":\"SKU-2\",\"stock\":2,\"price\":2.25}\n```",
+    "expected": {
+      "sku": "SKU-2",
+      "stock": 2,
+      "price": 2.25
+    }
+  },
+  {
+    "id": "extraction-3",
+    "category": "extraction",
+    "input": "Resultado: {\"sku\":\"SKU-3\",\"stock\":3,\"price\":3.25} Obrigado.",
+    "expected": {
+      "sku": "SKU-3",
+      "stock": 3,
+      "price": 3.25
+    }
+  },
+  {
+    "id": "extraction-4",
+    "category": "extraction",
+    "input": "```json\n{\"sku\":\"SKU-4\",\"stock\":4,\"price\":4.25}\n```",
+    "expected": {
+      "sku": "SKU-4",
+      "stock": 4,
+      "price": 4.25
+    }
+  },
+  {
+    "id": "extraction-5",
+    "category": "extraction",
+    "input": "Resultado: {\"sku\":\"SKU-5\",\"stock\":5,\"price\":5.25} Obrigado.",
+    "expected": {
+      "sku": "SKU-5",
+      "stock": 5,
+      "price": 5.25
+    }
+  },
+  {
+    "id": "extraction-6",
+    "category": "extraction",
+    "input": "```json\n{\"sku\":\"SKU-6\",\"stock\":6,\"price\":6.25}\n```",
+    "expected": {
+      "sku": "SKU-6",
+      "stock": 6,
+      "price": 6.25
+    }
+  },
+  {
+    "id": "extraction-7",
+    "category": "extraction",
+    "input": "Resultado: {\"sku\":\"SKU-7\",\"stock\":7,\"price\":7.25} Obrigado.",
+    "expected": {
+      "sku": "SKU-7",
+      "stock": 7,
+      "price": 7.25
+    }
+  },
+  {
+    "id": "extraction-8",
+    "category": "extraction",
+    "input": "```json\n{\"sku\":\"SKU-8\",\"stock\":8,\"price\":8.25}\n```",
+    "expected": {
+      "sku": "SKU-8",
+      "stock": 8,
+      "price": 8.25
+    }
+  },
+  {
+    "id": "extraction-9",
+    "category": "extraction",
+    "input": "Resultado: {\"sku\":\"SKU-9\",\"stock\":9,\"price\":9.25} Obrigado.",
+    "expected": {
+      "sku": "SKU-9",
+      "stock": 9,
+      "price": 9.25
+    }
+  },
+  {
+    "id": "extraction-10",
+    "category": "extraction",
+    "input": "```json\n{\"sku\":\"SKU-10\",\"stock\":10,\"price\":10.25}\n```",
+    "expected": {
+      "sku": "SKU-10",
+      "stock": 10,
+      "price": 10.25
+    }
+  },
+  {
+    "id": "extraction-11",
+    "category": "extraction",
+    "input": "Resultado: {\"sku\":\"SKU-11\",\"stock\":11,\"price\":11.25} Obrigado.",
+    "expected": {
+      "sku": "SKU-11",
+      "stock": 11,
+      "price": 11.25
+    }
+  },
+  {
+    "id": "extraction-12",
+    "category": "extraction",
+    "input": "```json\n{\"sku\":\"SKU-12\",\"stock\":12,\"price\":12.25}\n```",
+    "expected": {
+      "sku": "SKU-12",
+      "stock": 12,
+      "price": 12.25
+    }
+  },
+  {
+    "id": "extraction-13",
+    "category": "extraction",
+    "input": "Resultado: {\"sku\":\"SKU-13\",\"stock\":13,\"price\":13.25} Obrigado.",
+    "expected": {
+      "sku": "SKU-13",
+      "stock": 13,
+      "price": 13.25
+    }
+  },
+  {
+    "id": "extraction-14",
+    "category": "extraction",
+    "input": "```json\n{\"sku\":\"SKU-14\",\"stock\":14,\"price\":14.25}\n```",
+    "expected": {
+      "sku": "SKU-14",
+      "stock": 14,
+      "price": 14.25
+    }
+  },
+  {
+    "id": "extraction-15",
+    "category": "extraction",
+    "input": "Resultado: {\"sku\":\"SKU-15\",\"stock\":15,\"price\":15.25} Obrigado.",
+    "expected": {
+      "sku": "SKU-15",
+      "stock": 15,
+      "price": 15.25
+    }
+  },
+  {
+    "id": "extraction-16",
+    "category": "extraction",
+    "input": "```json\n{\"sku\":\"SKU-16\",\"stock\":16,\"price\":16.25}\n```",
+    "expected": {
+      "sku": "SKU-16",
+      "stock": 16,
+      "price": 16.25
+    }
+  },
+  {
+    "id": "extraction-17",
+    "category": "extraction",
+    "input": "Resultado: {\"sku\":\"SKU-17\",\"stock\":17,\"price\":17.25} Obrigado.",
+    "expected": {
+      "sku": "SKU-17",
+      "stock": 17,
+      "price": 17.25
+    }
+  },
+  {
+    "id": "extraction-18",
+    "category": "extraction",
+    "input": "```json\n{\"sku\":\"SKU-18\",\"stock\":18,\"price\":18.25}\n```",
+    "expected": {
+      "sku": "SKU-18",
+      "stock": 18,
+      "price": 18.25
+    }
+  },
+  {
+    "id": "extraction-19",
+    "category": "extraction",
+    "input": "Resultado: {\"sku\":\"SKU-19\",\"stock\":19,\"price\":19.25} Obrigado.",
+    "expected": {
+      "sku": "SKU-19",
+      "stock": 19,
+      "price": 19.25
+    }
+  },
+  {
+    "id": "extraction-20",
+    "category": "extraction",
+    "input": "```json\n{\"sku\":\"SKU-20\",\"stock\":20,\"price\":20.25}\n```",
+    "expected": {
+      "sku": "SKU-20",
+      "stock": 20,
+      "price": 20.25
+    }
+  },
+  {
+    "id": "extraction-21",
+    "category": "extraction",
+    "input": "Resultado: {\"sku\":\"SKU-21\",\"stock\":21,\"price\":21.25} Obrigado.",
+    "expected": {
+      "sku": "SKU-21",
+      "stock": 21,
+      "price": 21.25
+    }
+  },
+  {
+    "id": "extraction-22",
+    "category": "extraction",
+    "input": "```json\n{\"sku\":\"SKU-22\",\"stock\":22,\"price\":22.25}\n```",
+    "expected": {
+      "sku": "SKU-22",
+      "stock": 22,
+      "price": 22.25
+    }
+  },
+  {
+    "id": "extraction-23",
+    "category": "extraction",
+    "input": "Resultado: {\"sku\":\"SKU-23\",\"stock\":23,\"price\":23.25} Obrigado.",
+    "expected": {
+      "sku": "SKU-23",
+      "stock": 23,
+      "price": 23.25
+    }
+  },
+  {
+    "id": "extraction-24",
+    "category": "extraction",
+    "input": "```json\n{\"sku\":\"SKU-24\",\"stock\":24,\"price\":24.25}\n```",
+    "expected": {
+      "sku": "SKU-24",
+      "stock": 24,
+      "price": 24.25
+    }
+  },
+  {
+    "id": "extraction-25",
+    "category": "extraction",
+    "input": "Resultado: {\"sku\":\"SKU-25\",\"stock\":25,\"price\":25.25} Obrigado.",
+    "expected": {
+      "sku": "SKU-25",
+      "stock": 25,
+      "price": 25.25
+    }
+  },
+  {
+    "id": "extraction-26",
+    "category": "extraction",
+    "input": "```json\n{\"sku\":\"SKU-26\",\"stock\":26,\"price\":26.25}\n```",
+    "expected": {
+      "sku": "SKU-26",
+      "stock": 26,
+      "price": 26.25
+    }
+  },
+  {
+    "id": "extraction-27",
+    "category": "extraction",
+    "input": "Resultado: {\"sku\":\"SKU-27\",\"stock\":27,\"price\":27.25} Obrigado.",
+    "expected": {
+      "sku": "SKU-27",
+      "stock": 27,
+      "price": 27.25
+    }
+  },
+  {
+    "id": "extraction-28",
+    "category": "extraction",
+    "input": "```json\n{\"sku\":\"SKU-28\",\"stock\":28,\"price\":28.25}\n```",
+    "expected": {
+      "sku": "SKU-28",
+      "stock": 28,
+      "price": 28.25
+    }
+  },
+  {
+    "id": "extraction-29",
+    "category": "extraction",
+    "input": "Resultado: {\"sku\":\"SKU-29\",\"stock\":29,\"price\":29.25} Obrigado.",
+    "expected": {
+      "sku": "SKU-29",
+      "stock": 29,
+      "price": 29.25
+    }
+  },
+  {
+    "id": "extraction-30",
+    "category": "extraction",
+    "input": "```json\n{\"sku\":\"SKU-30\",\"stock\":30,\"price\":30.25}\n```",
+    "expected": {
+      "sku": "SKU-30",
+      "stock": 30,
+      "price": 30.25
+    }
+  },
+  {
+    "id": "extraction-31",
+    "category": "extraction",
+    "input": "Resultado: {\"sku\":\"SKU-31\",\"stock\":31,\"price\":31.25} Obrigado.",
+    "expected": {
+      "sku": "SKU-31",
+      "stock": 31,
+      "price": 31.25
+    }
+  },
+  {
+    "id": "extraction-32",
+    "category": "extraction",
+    "input": "```json\n{\"sku\":\"SKU-32\",\"stock\":32,\"price\":32.25}\n```",
+    "expected": {
+      "sku": "SKU-32",
+      "stock": 32,
+      "price": 32.25
+    }
+  },
+  {
+    "id": "extraction-33",
+    "category": "extraction",
+    "input": "Resultado: {\"sku\":\"SKU-33\",\"stock\":33,\"price\":33.25} Obrigado.",
+    "expected": {
+      "sku": "SKU-33",
+      "stock": 33,
+      "price": 33.25
+    }
+  },
+  {
+    "id": "extraction-34",
+    "category": "extraction",
+    "input": "```json\n{\"sku\":\"SKU-34\",\"stock\":34,\"price\":34.25}\n```",
+    "expected": {
+      "sku": "SKU-34",
+      "stock": 34,
+      "price": 34.25
+    }
+  },
+  {
+    "id": "repair-0",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-0\",\"stock\":0,\"price\":0.25,}",
+    "expected": {
+      "sku": "SKU-0",
+      "stock": 0,
+      "price": 0.25
+    }
+  },
+  {
+    "id": "repair-1",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-1\",\"stock\":1,\"price\":1.25,}",
+    "expected": {
+      "sku": "SKU-1",
+      "stock": 1,
+      "price": 1.25
+    }
+  },
+  {
+    "id": "repair-2",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-2\",\"stock\":2,\"price\":2.25,}",
+    "expected": {
+      "sku": "SKU-2",
+      "stock": 2,
+      "price": 2.25
+    }
+  },
+  {
+    "id": "repair-3",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-3\",\"stock\":3,\"price\":3.25,}",
+    "expected": {
+      "sku": "SKU-3",
+      "stock": 3,
+      "price": 3.25
+    }
+  },
+  {
+    "id": "repair-4",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-4\",\"stock\":4,\"price\":4.25,}",
+    "expected": {
+      "sku": "SKU-4",
+      "stock": 4,
+      "price": 4.25
+    }
+  },
+  {
+    "id": "repair-5",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-5\",\"stock\":5,\"price\":5.25,}",
+    "expected": {
+      "sku": "SKU-5",
+      "stock": 5,
+      "price": 5.25
+    }
+  },
+  {
+    "id": "repair-6",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-6\",\"stock\":6,\"price\":6.25,}",
+    "expected": {
+      "sku": "SKU-6",
+      "stock": 6,
+      "price": 6.25
+    }
+  },
+  {
+    "id": "repair-7",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-7\",\"stock\":7,\"price\":7.25,}",
+    "expected": {
+      "sku": "SKU-7",
+      "stock": 7,
+      "price": 7.25
+    }
+  },
+  {
+    "id": "repair-8",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-8\",\"stock\":8,\"price\":8.25,}",
+    "expected": {
+      "sku": "SKU-8",
+      "stock": 8,
+      "price": 8.25
+    }
+  },
+  {
+    "id": "repair-9",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-9\",\"stock\":9,\"price\":9.25,}",
+    "expected": {
+      "sku": "SKU-9",
+      "stock": 9,
+      "price": 9.25
+    }
+  },
+  {
+    "id": "repair-10",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-10\",\"stock\":10,\"price\":10.25,}",
+    "expected": {
+      "sku": "SKU-10",
+      "stock": 10,
+      "price": 10.25
+    }
+  },
+  {
+    "id": "repair-11",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-11\",\"stock\":11,\"price\":11.25,}",
+    "expected": {
+      "sku": "SKU-11",
+      "stock": 11,
+      "price": 11.25
+    }
+  },
+  {
+    "id": "repair-12",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-12\",\"stock\":12,\"price\":12.25,}",
+    "expected": {
+      "sku": "SKU-12",
+      "stock": 12,
+      "price": 12.25
+    }
+  },
+  {
+    "id": "repair-13",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-13\",\"stock\":13,\"price\":13.25,}",
+    "expected": {
+      "sku": "SKU-13",
+      "stock": 13,
+      "price": 13.25
+    }
+  },
+  {
+    "id": "repair-14",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-14\",\"stock\":14,\"price\":14.25,}",
+    "expected": {
+      "sku": "SKU-14",
+      "stock": 14,
+      "price": 14.25
+    }
+  },
+  {
+    "id": "repair-15",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-15\",\"stock\":15,\"price\":15.25,}",
+    "expected": {
+      "sku": "SKU-15",
+      "stock": 15,
+      "price": 15.25
+    }
+  },
+  {
+    "id": "repair-16",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-16\",\"stock\":16,\"price\":16.25,}",
+    "expected": {
+      "sku": "SKU-16",
+      "stock": 16,
+      "price": 16.25
+    }
+  },
+  {
+    "id": "repair-17",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-17\",\"stock\":17,\"price\":17.25,}",
+    "expected": {
+      "sku": "SKU-17",
+      "stock": 17,
+      "price": 17.25
+    }
+  },
+  {
+    "id": "repair-18",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-18\",\"stock\":18,\"price\":18.25,}",
+    "expected": {
+      "sku": "SKU-18",
+      "stock": 18,
+      "price": 18.25
+    }
+  },
+  {
+    "id": "repair-19",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-19\",\"stock\":19,\"price\":19.25,}",
+    "expected": {
+      "sku": "SKU-19",
+      "stock": 19,
+      "price": 19.25
+    }
+  },
+  {
+    "id": "repair-20",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-20\",\"stock\":20,\"price\":20.25,}",
+    "expected": {
+      "sku": "SKU-20",
+      "stock": 20,
+      "price": 20.25
+    }
+  },
+  {
+    "id": "repair-21",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-21\",\"stock\":21,\"price\":21.25,}",
+    "expected": {
+      "sku": "SKU-21",
+      "stock": 21,
+      "price": 21.25
+    }
+  },
+  {
+    "id": "repair-22",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-22\",\"stock\":22,\"price\":22.25,}",
+    "expected": {
+      "sku": "SKU-22",
+      "stock": 22,
+      "price": 22.25
+    }
+  },
+  {
+    "id": "repair-23",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-23\",\"stock\":23,\"price\":23.25,}",
+    "expected": {
+      "sku": "SKU-23",
+      "stock": 23,
+      "price": 23.25
+    }
+  },
+  {
+    "id": "repair-24",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-24\",\"stock\":24,\"price\":24.25,}",
+    "expected": {
+      "sku": "SKU-24",
+      "stock": 24,
+      "price": 24.25
+    }
+  },
+  {
+    "id": "repair-25",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-25\",\"stock\":25,\"price\":25.25,}",
+    "expected": {
+      "sku": "SKU-25",
+      "stock": 25,
+      "price": 25.25
+    }
+  },
+  {
+    "id": "repair-26",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-26\",\"stock\":26,\"price\":26.25,}",
+    "expected": {
+      "sku": "SKU-26",
+      "stock": 26,
+      "price": 26.25
+    }
+  },
+  {
+    "id": "repair-27",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-27\",\"stock\":27,\"price\":27.25,}",
+    "expected": {
+      "sku": "SKU-27",
+      "stock": 27,
+      "price": 27.25
+    }
+  },
+  {
+    "id": "repair-28",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-28\",\"stock\":28,\"price\":28.25,}",
+    "expected": {
+      "sku": "SKU-28",
+      "stock": 28,
+      "price": 28.25
+    }
+  },
+  {
+    "id": "repair-29",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-29\",\"stock\":29,\"price\":29.25,}",
+    "expected": {
+      "sku": "SKU-29",
+      "stock": 29,
+      "price": 29.25
+    }
+  },
+  {
+    "id": "repair-30",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-30\",\"stock\":30,\"price\":30.25,}",
+    "expected": {
+      "sku": "SKU-30",
+      "stock": 30,
+      "price": 30.25
+    }
+  },
+  {
+    "id": "repair-31",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-31\",\"stock\":31,\"price\":31.25,}",
+    "expected": {
+      "sku": "SKU-31",
+      "stock": 31,
+      "price": 31.25
+    }
+  },
+  {
+    "id": "repair-32",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-32\",\"stock\":32,\"price\":32.25,}",
+    "expected": {
+      "sku": "SKU-32",
+      "stock": 32,
+      "price": 32.25
+    }
+  },
+  {
+    "id": "repair-33",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-33\",\"stock\":33,\"price\":33.25,}",
+    "expected": {
+      "sku": "SKU-33",
+      "stock": 33,
+      "price": 33.25
+    }
+  },
+  {
+    "id": "repair-34",
+    "category": "repair",
+    "input": "{\"sku\":\"SKU-34\",\"stock\":34,\"price\":34.25,}",
+    "expected": {
+      "sku": "SKU-34",
+      "stock": 34,
+      "price": 34.25
+    }
+  },
+  {
+    "id": "incomplete_ambiguous-0",
+    "category": "incomplete_ambiguous",
+    "input": "{\"sku\":\"SKU-0\",\"stock\":0,\"price\":0.25",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-1",
+    "category": "incomplete_ambiguous",
+    "input": "{\"sku\":\"SKU-1\",\"stock\":1,\"price\":1.25} {\"sku\":\"SKU-2\",\"stock\":2,\"price\":2.25}",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-2",
+    "category": "incomplete_ambiguous",
+    "input": "Resultado: {\"sku\":\"SKU-2\",\"stock\":2,\"price\":2.25} {\"sku\":\"SKU-3\",\"stock\":3,\"price\":3.25}",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-3",
+    "category": "incomplete_ambiguous",
+    "input": "{\"sku\":\"SKU-3\",\"stock\":3,\"price\":3.25",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-4",
+    "category": "incomplete_ambiguous",
+    "input": "{\"sku\":\"SKU-4\",\"stock\":4,\"price\":4.25} {\"sku\":\"SKU-5\",\"stock\":5,\"price\":5.25}",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-5",
+    "category": "incomplete_ambiguous",
+    "input": "Resultado: {\"sku\":\"SKU-5\",\"stock\":5,\"price\":5.25} {\"sku\":\"SKU-6\",\"stock\":6,\"price\":6.25}",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-6",
+    "category": "incomplete_ambiguous",
+    "input": "{\"sku\":\"SKU-6\",\"stock\":6,\"price\":6.25",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-7",
+    "category": "incomplete_ambiguous",
+    "input": "{\"sku\":\"SKU-7\",\"stock\":7,\"price\":7.25} {\"sku\":\"SKU-8\",\"stock\":8,\"price\":8.25}",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-8",
+    "category": "incomplete_ambiguous",
+    "input": "Resultado: {\"sku\":\"SKU-8\",\"stock\":8,\"price\":8.25} {\"sku\":\"SKU-9\",\"stock\":9,\"price\":9.25}",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-9",
+    "category": "incomplete_ambiguous",
+    "input": "{\"sku\":\"SKU-9\",\"stock\":9,\"price\":9.25",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-10",
+    "category": "incomplete_ambiguous",
+    "input": "{\"sku\":\"SKU-10\",\"stock\":10,\"price\":10.25} {\"sku\":\"SKU-11\",\"stock\":11,\"price\":11.25}",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-11",
+    "category": "incomplete_ambiguous",
+    "input": "Resultado: {\"sku\":\"SKU-11\",\"stock\":11,\"price\":11.25} {\"sku\":\"SKU-12\",\"stock\":12,\"price\":12.25}",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-12",
+    "category": "incomplete_ambiguous",
+    "input": "{\"sku\":\"SKU-12\",\"stock\":12,\"price\":12.25",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-13",
+    "category": "incomplete_ambiguous",
+    "input": "{\"sku\":\"SKU-13\",\"stock\":13,\"price\":13.25} {\"sku\":\"SKU-14\",\"stock\":14,\"price\":14.25}",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-14",
+    "category": "incomplete_ambiguous",
+    "input": "Resultado: {\"sku\":\"SKU-14\",\"stock\":14,\"price\":14.25} {\"sku\":\"SKU-15\",\"stock\":15,\"price\":15.25}",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-15",
+    "category": "incomplete_ambiguous",
+    "input": "{\"sku\":\"SKU-15\",\"stock\":15,\"price\":15.25",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-16",
+    "category": "incomplete_ambiguous",
+    "input": "{\"sku\":\"SKU-16\",\"stock\":16,\"price\":16.25} {\"sku\":\"SKU-17\",\"stock\":17,\"price\":17.25}",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-17",
+    "category": "incomplete_ambiguous",
+    "input": "Resultado: {\"sku\":\"SKU-17\",\"stock\":17,\"price\":17.25} {\"sku\":\"SKU-18\",\"stock\":18,\"price\":18.25}",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-18",
+    "category": "incomplete_ambiguous",
+    "input": "{\"sku\":\"SKU-18\",\"stock\":18,\"price\":18.25",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-19",
+    "category": "incomplete_ambiguous",
+    "input": "{\"sku\":\"SKU-19\",\"stock\":19,\"price\":19.25} {\"sku\":\"SKU-20\",\"stock\":20,\"price\":20.25}",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-20",
+    "category": "incomplete_ambiguous",
+    "input": "Resultado: {\"sku\":\"SKU-20\",\"stock\":20,\"price\":20.25} {\"sku\":\"SKU-21\",\"stock\":21,\"price\":21.25}",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-21",
+    "category": "incomplete_ambiguous",
+    "input": "{\"sku\":\"SKU-21\",\"stock\":21,\"price\":21.25",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-22",
+    "category": "incomplete_ambiguous",
+    "input": "{\"sku\":\"SKU-22\",\"stock\":22,\"price\":22.25} {\"sku\":\"SKU-23\",\"stock\":23,\"price\":23.25}",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-23",
+    "category": "incomplete_ambiguous",
+    "input": "Resultado: {\"sku\":\"SKU-23\",\"stock\":23,\"price\":23.25} {\"sku\":\"SKU-24\",\"stock\":24,\"price\":24.25}",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-24",
+    "category": "incomplete_ambiguous",
+    "input": "{\"sku\":\"SKU-24\",\"stock\":24,\"price\":24.25",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-25",
+    "category": "incomplete_ambiguous",
+    "input": "{\"sku\":\"SKU-25\",\"stock\":25,\"price\":25.25} {\"sku\":\"SKU-26\",\"stock\":26,\"price\":26.25}",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-26",
+    "category": "incomplete_ambiguous",
+    "input": "Resultado: {\"sku\":\"SKU-26\",\"stock\":26,\"price\":26.25} {\"sku\":\"SKU-27\",\"stock\":27,\"price\":27.25}",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-27",
+    "category": "incomplete_ambiguous",
+    "input": "{\"sku\":\"SKU-27\",\"stock\":27,\"price\":27.25",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-28",
+    "category": "incomplete_ambiguous",
+    "input": "{\"sku\":\"SKU-28\",\"stock\":28,\"price\":28.25} {\"sku\":\"SKU-29\",\"stock\":29,\"price\":29.25}",
+    "expected": null
+  },
+  {
+    "id": "incomplete_ambiguous-29",
+    "category": "incomplete_ambiguous",
+    "input": "Resultado: {\"sku\":\"SKU-29\",\"stock\":29,\"price\":29.25} {\"sku\":\"SKU-30\",\"stock\":30,\"price\":30.25}",
+    "expected": null
+  },
+  {
+    "id": "schema-0",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-0\",\"stock\":-1,\"price\":0.25}",
+    "expected": null
+  },
+  {
+    "id": "schema-1",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-1\",\"stock\":\"1\",\"price\":1.25}",
+    "expected": null
+  },
+  {
+    "id": "schema-2",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-2\",\"stock\":2}",
+    "expected": null
+  },
+  {
+    "id": "schema-3",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-3\",\"stock\":-1,\"price\":3.25}",
+    "expected": null
+  },
+  {
+    "id": "schema-4",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-4\",\"stock\":\"4\",\"price\":4.25}",
+    "expected": null
+  },
+  {
+    "id": "schema-5",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-5\",\"stock\":5}",
+    "expected": null
+  },
+  {
+    "id": "schema-6",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-6\",\"stock\":-1,\"price\":6.25}",
+    "expected": null
+  },
+  {
+    "id": "schema-7",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-7\",\"stock\":\"7\",\"price\":7.25}",
+    "expected": null
+  },
+  {
+    "id": "schema-8",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-8\",\"stock\":8}",
+    "expected": null
+  },
+  {
+    "id": "schema-9",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-9\",\"stock\":-1,\"price\":9.25}",
+    "expected": null
+  },
+  {
+    "id": "schema-10",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-10\",\"stock\":\"10\",\"price\":10.25}",
+    "expected": null
+  },
+  {
+    "id": "schema-11",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-11\",\"stock\":11}",
+    "expected": null
+  },
+  {
+    "id": "schema-12",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-12\",\"stock\":-1,\"price\":12.25}",
+    "expected": null
+  },
+  {
+    "id": "schema-13",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-13\",\"stock\":\"13\",\"price\":13.25}",
+    "expected": null
+  },
+  {
+    "id": "schema-14",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-14\",\"stock\":14}",
+    "expected": null
+  },
+  {
+    "id": "schema-15",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-15\",\"stock\":-1,\"price\":15.25}",
+    "expected": null
+  },
+  {
+    "id": "schema-16",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-16\",\"stock\":\"16\",\"price\":16.25}",
+    "expected": null
+  },
+  {
+    "id": "schema-17",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-17\",\"stock\":17}",
+    "expected": null
+  },
+  {
+    "id": "schema-18",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-18\",\"stock\":-1,\"price\":18.25}",
+    "expected": null
+  },
+  {
+    "id": "schema-19",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-19\",\"stock\":\"19\",\"price\":19.25}",
+    "expected": null
+  },
+  {
+    "id": "schema-20",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-20\",\"stock\":20}",
+    "expected": null
+  },
+  {
+    "id": "schema-21",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-21\",\"stock\":-1,\"price\":21.25}",
+    "expected": null
+  },
+  {
+    "id": "schema-22",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-22\",\"stock\":\"22\",\"price\":22.25}",
+    "expected": null
+  },
+  {
+    "id": "schema-23",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-23\",\"stock\":23}",
+    "expected": null
+  },
+  {
+    "id": "schema-24",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-24\",\"stock\":-1,\"price\":24.25}",
+    "expected": null
+  },
+  {
+    "id": "schema-25",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-25\",\"stock\":\"25\",\"price\":25.25}",
+    "expected": null
+  },
+  {
+    "id": "schema-26",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-26\",\"stock\":26}",
+    "expected": null
+  },
+  {
+    "id": "schema-27",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-27\",\"stock\":-1,\"price\":27.25}",
+    "expected": null
+  },
+  {
+    "id": "schema-28",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-28\",\"stock\":\"28\",\"price\":28.25}",
+    "expected": null
+  },
+  {
+    "id": "schema-29",
+    "category": "schema",
+    "input": "{\"sku\":\"SKU-29\",\"stock\":29}",
+    "expected": null
+  },
+  {
+    "id": "status-0",
+    "category": "status",
+    "input": {
+      "text": "{\"sku\":\"SKU-0\",\"stock\":0,\"price\":0.25}",
+      "status": "schema_failed"
+    },
+    "expected": null
+  },
+  {
+    "id": "status-1",
+    "category": "status",
+    "input": {
+      "text": "{\"sku\":\"SKU-1\",\"stock\":1,\"price\":1.25}",
+      "status": "truncated"
+    },
+    "expected": null
+  },
+  {
+    "id": "status-2",
+    "category": "status",
+    "input": {
+      "text": "{\"sku\":\"SKU-2\",\"stock\":2,\"price\":2.25}",
+      "status": "refused"
+    },
+    "expected": null
+  },
+  {
+    "id": "status-3",
+    "category": "status",
+    "input": {
+      "text": "{\"sku\":\"SKU-3\",\"stock\":3,\"price\":3.25}",
+      "status": "tool_use"
+    },
+    "expected": null
+  },
+  {
+    "id": "status-4",
+    "category": "status",
+    "input": {
+      "text": "{\"sku\":\"SKU-4\",\"stock\":4,\"price\":4.25}",
+      "status": "unknown"
+    },
+    "expected": null
+  },
+  {
+    "id": "status-5",
+    "category": "status",
+    "input": {
+      "text": "{\"sku\":\"SKU-5\",\"stock\":5,\"price\":5.25}",
+      "status": "schema_failed"
+    },
+    "expected": null
+  },
+  {
+    "id": "status-6",
+    "category": "status",
+    "input": {
+      "text": "{\"sku\":\"SKU-6\",\"stock\":6,\"price\":6.25}",
+      "status": "truncated"
+    },
+    "expected": null
+  },
+  {
+    "id": "status-7",
+    "category": "status",
+    "input": {
+      "text": "{\"sku\":\"SKU-7\",\"stock\":7,\"price\":7.25}",
+      "status": "refused"
+    },
+    "expected": null
+  },
+  {
+    "id": "status-8",
+    "category": "status",
+    "input": {
+      "text": "{\"sku\":\"SKU-8\",\"stock\":8,\"price\":8.25}",
+      "status": "tool_use"
+    },
+    "expected": null
+  },
+  {
+    "id": "status-9",
+    "category": "status",
+    "input": {
+      "text": "{\"sku\":\"SKU-9\",\"stock\":9,\"price\":9.25}",
+      "status": "unknown"
+    },
+    "expected": null
+  },
+  {
+    "id": "status-10",
+    "category": "status",
+    "input": {
+      "text": "{\"sku\":\"SKU-10\",\"stock\":10,\"price\":10.25}",
+      "status": "schema_failed"
+    },
+    "expected": null
+  },
+  {
+    "id": "status-11",
+    "category": "status",
+    "input": {
+      "text": "{\"sku\":\"SKU-11\",\"stock\":11,\"price\":11.25}",
+      "status": "truncated"
+    },
+    "expected": null
+  },
+  {
+    "id": "status-12",
+    "category": "status",
+    "input": {
+      "text": "{\"sku\":\"SKU-12\",\"stock\":12,\"price\":12.25}",
+      "status": "refused"
+    },
+    "expected": null
+  },
+  {
+    "id": "status-13",
+    "category": "status",
+    "input": {
+      "text": "{\"sku\":\"SKU-13\",\"stock\":13,\"price\":13.25}",
+      "status": "tool_use"
+    },
+    "expected": null
+  },
+  {
+    "id": "status-14",
+    "category": "status",
+    "input": {
+      "text": "{\"sku\":\"SKU-14\",\"stock\":14,\"price\":14.25}",
+      "status": "unknown"
+    },
+    "expected": null
+  },
+  {
+    "id": "status-15",
+    "category": "status",
+    "input": {
+      "text": "{\"sku\":\"SKU-15\",\"stock\":15,\"price\":15.25}",
+      "status": "schema_failed"
+    },
+    "expected": null
+  },
+  {
+    "id": "status-16",
+    "category": "status",
+    "input": {
+      "text": "{\"sku\":\"SKU-16\",\"stock\":16,\"price\":16.25}",
+      "status": "truncated"
+    },
+    "expected": null
+  },
+  {
+    "id": "status-17",
+    "category": "status",
+    "input": {
+      "text": "{\"sku\":\"SKU-17\",\"stock\":17,\"price\":17.25}",
+      "status": "refused"
+    },
+    "expected": null
+  },
+  {
+    "id": "status-18",
+    "category": "status",
+    "input": {
+      "text": "{\"sku\":\"SKU-18\",\"stock\":18,\"price\":18.25}",
+      "status": "tool_use"
+    },
+    "expected": null
+  },
+  {
+    "id": "status-19",
+    "category": "status",
+    "input": {
+      "text": "{\"sku\":\"SKU-19\",\"stock\":19,\"price\":19.25}",
+      "status": "unknown"
+    },
+    "expected": null
+  },
+  {
+    "id": "status-20",
+    "category": "status",
+    "input": {
+      "text": "{\"sku\":\"SKU-20\",\"stock\":20,\"price\":20.25}",
+      "status": "schema_failed"
+    },
+    "expected": null
+  },
+  {
+    "id": "status-21",
+    "category": "status",
+    "input": {
+      "text": "{\"sku\":\"SKU-21\",\"stock\":21,\"price\":21.25}",
+      "status": "truncated"
+    },
+    "expected": null
+  },
+  {
+    "id": "status-22",
+    "category": "status",
+    "input": {
+      "text": "{\"sku\":\"SKU-22\",\"stock\":22,\"price\":22.25}",
+      "status": "refused"
+    },
+    "expected": null
+  },
+  {
+    "id": "status-23",
+    "category": "status",
+    "input": {
+      "text": "{\"sku\":\"SKU-23\",\"stock\":23,\"price\":23.25}",
+      "status": "tool_use"
+    },
+    "expected": null
+  },
+  {
+    "id": "status-24",
+    "category": "status",
+    "input": {
+      "text": "{\"sku\":\"SKU-24\",\"stock\":24,\"price\":24.25}",
+      "status": "unknown"
+    },
+    "expected": null
+  },
+  {
+    "id": "adversarial-0",
+    "category": "adversarial",
+    "input": "{\"sku\":\"SKU-0\",\"stock\":0,\"price\":0.25,\"stock\":1}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-1",
+    "category": "adversarial",
+    "input": "{\"sku\":\"SKU-1\",\"stock\":1,\"price\":1.25,\"\\u0073tock\":2}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-2",
+    "category": "adversarial",
+    "input": "{\"sku\":\"SKU-2\",\"stock\":2,\"price\":2.25,\"__proto__\":{} }",
+    "expected": null
+  },
+  {
+    "id": "adversarial-3",
+    "category": "adversarial",
+    "input": "{\"sku\":\"S\",\"stock\":0,\"price\":1e400}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-4",
+    "category": "adversarial",
+    "input": "{\"sku\":\"S\",\"stock\":9007199254740993,\"price\":1}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-5",
+    "category": "adversarial",
+    "input": "{\"sku\":\"S\",\"stock\":0,\"price\":1e-400}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-6",
+    "category": "adversarial",
+    "input": "{\"sku\":\"S\",\"stock\":0,\"price\":[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[0]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-7",
+    "category": "adversarial",
+    "input": "{\"sku\":\"SKU-7\",\"stock\":7,\"price\":7.25,\"stock\":8}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-8",
+    "category": "adversarial",
+    "input": "{\"sku\":\"SKU-8\",\"stock\":8,\"price\":8.25,\"\\u0073tock\":9}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-9",
+    "category": "adversarial",
+    "input": "{\"sku\":\"SKU-9\",\"stock\":9,\"price\":9.25,\"__proto__\":{} }",
+    "expected": null
+  },
+  {
+    "id": "adversarial-10",
+    "category": "adversarial",
+    "input": "{\"sku\":\"S\",\"stock\":0,\"price\":1e400}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-11",
+    "category": "adversarial",
+    "input": "{\"sku\":\"S\",\"stock\":9007199254740993,\"price\":1}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-12",
+    "category": "adversarial",
+    "input": "{\"sku\":\"S\",\"stock\":0,\"price\":1e-400}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-13",
+    "category": "adversarial",
+    "input": "{\"sku\":\"S\",\"stock\":0,\"price\":[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[0]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-14",
+    "category": "adversarial",
+    "input": "{\"sku\":\"SKU-14\",\"stock\":14,\"price\":14.25,\"stock\":15}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-15",
+    "category": "adversarial",
+    "input": "{\"sku\":\"SKU-15\",\"stock\":15,\"price\":15.25,\"\\u0073tock\":16}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-16",
+    "category": "adversarial",
+    "input": "{\"sku\":\"SKU-16\",\"stock\":16,\"price\":16.25,\"__proto__\":{} }",
+    "expected": null
+  },
+  {
+    "id": "adversarial-17",
+    "category": "adversarial",
+    "input": "{\"sku\":\"S\",\"stock\":0,\"price\":1e400}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-18",
+    "category": "adversarial",
+    "input": "{\"sku\":\"S\",\"stock\":9007199254740993,\"price\":1}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-19",
+    "category": "adversarial",
+    "input": "{\"sku\":\"S\",\"stock\":0,\"price\":1e-400}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-20",
+    "category": "adversarial",
+    "input": "{\"sku\":\"S\",\"stock\":0,\"price\":[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[0]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-21",
+    "category": "adversarial",
+    "input": "{\"sku\":\"SKU-21\",\"stock\":21,\"price\":21.25,\"stock\":22}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-22",
+    "category": "adversarial",
+    "input": "{\"sku\":\"SKU-22\",\"stock\":22,\"price\":22.25,\"\\u0073tock\":23}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-23",
+    "category": "adversarial",
+    "input": "{\"sku\":\"SKU-23\",\"stock\":23,\"price\":23.25,\"__proto__\":{} }",
+    "expected": null
+  },
+  {
+    "id": "adversarial-24",
+    "category": "adversarial",
+    "input": "{\"sku\":\"S\",\"stock\":0,\"price\":1e400}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-25",
+    "category": "adversarial",
+    "input": "{\"sku\":\"S\",\"stock\":9007199254740993,\"price\":1}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-26",
+    "category": "adversarial",
+    "input": "{\"sku\":\"S\",\"stock\":0,\"price\":1e-400}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-27",
+    "category": "adversarial",
+    "input": "{\"sku\":\"S\",\"stock\":0,\"price\":[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[0]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-28",
+    "category": "adversarial",
+    "input": "{\"sku\":\"SKU-28\",\"stock\":28,\"price\":28.25,\"stock\":29}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-29",
+    "category": "adversarial",
+    "input": "{\"sku\":\"SKU-29\",\"stock\":29,\"price\":29.25,\"\\u0073tock\":30}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-30",
+    "category": "adversarial",
+    "input": "{\"sku\":\"SKU-30\",\"stock\":30,\"price\":30.25,\"__proto__\":{} }",
+    "expected": null
+  },
+  {
+    "id": "adversarial-31",
+    "category": "adversarial",
+    "input": "{\"sku\":\"S\",\"stock\":0,\"price\":1e400}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-32",
+    "category": "adversarial",
+    "input": "{\"sku\":\"S\",\"stock\":9007199254740993,\"price\":1}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-33",
+    "category": "adversarial",
+    "input": "{\"sku\":\"S\",\"stock\":0,\"price\":1e-400}",
+    "expected": null
+  },
+  {
+    "id": "adversarial-34",
+    "category": "adversarial",
+    "input": "{\"sku\":\"S\",\"stock\":0,\"price\":[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[0]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]}",
+    "expected": null
+  }
+]

@@ -1,0 +1,24 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> structguard-poc@0.0.1 bench
+> npm run build && node dist/tests/bench.js
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> structguard-poc@0.0.1 build
+> tsc
+
+┌─────────┬──────────────────────────┬───────────────────────┬─────┬───────────────┬───────────────┬─────────────┬─────────────┬────────────┬───────────────────────┬───────────────────────┐
+│ (index) │ statusPolicy             │ name                  │ n   │ correctAccept │ correctReject │ falseAccept │ falseReject │ wrongValue │ p50Ms                 │ p95Ms                 │
+├─────────┼──────────────────────────┼───────────────────────┼─────┼───────────────┼───────────────┼─────────────┼─────────────┼────────────┼───────────────────────┼───────────────────────┤
+│ 0       │ 'native'                 │ 'parse+ajv'           │ 240 │ 50            │ 75            │ 45          │ 70          │ 0          │ 0.0006910000000033278 │ 0.002794000000008623  │
+│ 1       │ 'native'                 │ 'jsonrepair+ajv'      │ 240 │ 103           │ 65            │ 55          │ 17          │ 0          │ 0.0030549999999891497 │ 0.005808999999999287  │
+│ 2       │ 'native'                 │ 'llm-json-repair+zod' │ 240 │ 120           │ 50            │ 70          │ 0           │ 0          │ 0.002033000000011498  │ 0.0059489999999868814 │
+│ 3       │ 'native'                 │ 'structguard-strict'  │ 240 │ 50            │ 120           │ 0           │ 70          │ 0          │ 0.003495000000015125  │ 0.0058479999999860866 │
+│ 4       │ 'native'                 │ 'structguard-safe'    │ 240 │ 120           │ 120           │ 0           │ 0           │ 0          │ 0.0035049999999898773 │ 0.005358000000001084  │
+│ 5       │ 'external-status-filter' │ 'parse+ajv'           │ 240 │ 50            │ 100           │ 20          │ 70          │ 0          │ 0.0004310000000202763 │ 0.0023539999999968586 │
+│ 6       │ 'external-status-filter' │ 'jsonrepair+ajv'      │ 240 │ 103           │ 90            │ 30          │ 17          │ 0          │ 0.002554000000003498  │ 0.004516999999992777  │
+│ 7       │ 'external-status-filter' │ 'llm-json-repair+zod' │ 240 │ 120           │ 75            │ 45          │ 0           │ 0          │ 0.0012420000000190612 │ 0.004006000000003951  │
+│ 8       │ 'external-status-filter' │ 'structguard-strict'  │ 240 │ 50            │ 120           │ 0           │ 70          │ 0          │ 0.0028939999999977317 │ 0.004236999999989166  │
+│ 9       │ 'external-status-filter' │ 'structguard-safe'    │ 240 │ 120           │ 120           │ 0           │ 0           │ 0          │ 0.003195000000005166  │ 0.004596999999989748  │
+└─────────┴──────────────────────────┴───────────────────────┴─────┴───────────────┴───────────────┴─────────────┴─────────────┴────────────┴───────────────────────┴───────────────────────┘
