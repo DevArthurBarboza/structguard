@@ -1,60 +1,83 @@
-# StructGuard — proof of concept (work in progress)
+# StructGuard
 
-Experimental TypeScript implementation of provider-aware JSON integrity validation.
-Not a published package, not production-ready, no SDK or API key required.
+Provider-aware, fail-closed validation and safe repair of structured AI outputs.
 
-## Run
+**Status:** beta candidate, not production-ready. This repository is public and MIT-licensed. The npm package is not published until a release is explicitly made.
 
-Node 24.24.0 was used for this experiment.
+## Quickstart
+
+Node.js 22 or newer. After a beta is published:
 
 ```sh
-npm ci --ignore-scripts
-npm test
-npm run bench
+npm install structguard@beta
 ```
 
-Results are written to `out/bench.json` and `out/corpus.json`.
-`out/test.log` and `out/bench.log` are the captured original run logs.
-The corpus has 240 synthetic cases. It is not a representative production dataset.
-
-## Example
+Until then, clone the repository and run `npm ci --ignore-scripts`, `npm test`, `npm run build`, and `npm pack`.
 
 ```ts
-import { createGuard, zodValidator } from './src/index.js';
-import { z } from 'zod';
+import { createGuard } from 'structguard/core';
+import { jsonSchema } from 'structguard/json-schema';
 
 const guard = createGuard({
-  validator: zodValidator(z.strictObject({ sku: z.string(), stock: z.number().int().nonnegative() })),
+  validator: jsonSchema({
+    type: 'object',
+    properties: { sku: { type: 'string' }, stock: { type: 'integer', minimum: 0 } },
+    required: ['sku', 'stock'],
+    additionalProperties: false
+  }),
   extraction: 'single',
   repair: 'safe'
 });
+
 const result = guard.validate({ status: 'complete', text: '{"sku":"SKU-1","stock":2,}' });
 if (result.ok) console.log(result.data);
 else console.error(result.errors);
 ```
 
-For Anthropic final messages, call `fromAnthropic(message)` before validation.
-`guard.execute` optionally accepts a caller-owned asynchronous generator and bounded retry options.
-Neither execution nor validation automatically contacts providers. Retrying generators must be side-effect free
-and honor AbortSignal; remote cancellation is not guaranteed.
+For inferred types, install optional peer Zod 4 (`npm install zod@^4`):
 
-## Scope and known gaps
+```ts
+import { createGuard } from 'structguard/core';
+import { zodValidator } from 'structguard/zod';
+import { z } from 'zod';
 
-- POC, not full PRD implementation: strict grammar preflight with bounded recursion rather than the proposed iterative scanner.
-- Only trailing comma repair and conservative extraction; no general repair, no streaming.
-- Hard-coded limits; simplified errors/changes, no attempt history; trusted validators/rules only.
-- No full numeric decimal fidelity, no isolated execution of callbacks or schema validators.
-- No holdout, fuzz campaign, multi-runtime release tests, full-size benchmark or security audit.
-- Benchmark dependencies are pinned together for the experiment; future package must isolate optional dependencies.
-- `toolcall-guard` returned HTTP 404 on NPM and was not benchmarked. No competitor code was emulated.
-- Package private, license UNLICENSED pending approval (MIT is the proposed eventual license).
-- Public source repository; no NPM publication yet.
+const guard = createGuard({
+  validator: zodValidator(z.strictObject({ sku: z.string(), stock: z.number().int() }))
+});
+const result = guard.validate('{"sku":"SKU-1","stock":2}');
+if (result.ok) console.log(result.data.sku);
+```
+
+## Policies
+
+- Strict parsing by default; safe mode only removes redundant trailing commas. Single extraction permits restricted prose or a single Markdown fence. Ambiguity or incompleteness is rejected.
+- Use a normalized envelope to reject provider failure/refusal/truncation before parsing. Set `requireStatus: true` to require metadata. For Anthropic final messages use `fromAnthropic` from `structguard/adapters/anthropic`.
+- No automatic coercion, filling fields, tool execution, network or telemetry. Duplicate keys, unsafe prototype names and unsafe integers are rejected. JSON Schema Draft-07 is supported via Ajv; Zod is optional. Validator/rule code is trusted, not sandboxed.
+- `validate` returns a discriminated result with errors, changes and attempt count. Dynamic paths and raw errors are redacted by default; changes use UTF-16 offsets. In successful results, data is deeply frozen.
+- Limits: default 256 KiB (cap 1 MiB), depth 64 (cap 128), 50,000 scanner tokens (cap 200,000), 32 changes (cap 128), 20 issues (cap 50). Configure via `limits`.
+- `guard.execute(generate, options)`: caller-owned asynchronous generation, zero retries by default, up to 3 additional attempts; timeout, AbortSignal, and attempt history. Set `allowRegeneration` to permit retries on invalid/incomplete output. The callback receives codes only; avoid side effects, and honor AbortSignal. Timeout does not preempt synchronous validation or guarantee remote cancellation.
+- Decimal fractions use JavaScript floating-point representation; use strings for exact decimal semantics. JSON schema conformity is not factual verification or authorization.
+
+## Development and verification
+
+```sh
+npm ci --ignore-scripts
+npm run typecheck
+npm test
+npm run bench
+npm run pack:check
+```
+
+The benchmark is synthetic, not a production incidence estimate. The original PoC results live in `out/`; the hardening test includes 1,000 valid/truncated pairs. GitHub Actions tests Node 22 and 24. Package smoke tests install the tarball in a temporary consumer and check ESM, CommonJS and type inference.
 
 ## Documentation
 
 - [Product requirements (Portuguese)](docs/PRD.md)
 - [Technical specification (Portuguese)](docs/SPEC_TECNICA.md)
-- [Proof-of-concept report (Portuguese)](docs/RELATORIO_POC.md)
-- [Release readiness and remaining work (Portuguese)](docs/STATUS_MVP.md)
+- [Original PoC report (Portuguese)](docs/RELATORIO_POC.md)
+- [Release readiness (Portuguese)](docs/STATUS_MVP.md)
+- [Release instructions](docs/RELEASE.md)
+- [Security policy](SECURITY.md)
+- [Contributing](CONTRIBUTING.md)
 
-The package is deliberately private in NPM metadata and UNLICENSED until the release license is approved; public source visibility alone does not grant an open-source license.
+MIT · Arthur Gonçalves Barboza

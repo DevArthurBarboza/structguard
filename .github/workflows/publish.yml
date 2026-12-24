@@ -1,0 +1,31 @@
+name: Publish beta to npm
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Exact beta version in package.json (requires configured npm trusted publisher)
+        required: true
+        type: string
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24.x'
+          registry-url: https://registry.npmjs.org
+          cache: npm
+      - name: Verify requested beta version
+        env:
+          EXPECTED_VERSION: ${{ inputs.version }}
+        run: |
+          node -e "const v=require('./package.json').version;if(v!==process.env.EXPECTED_VERSION||!/^[0-9]+\.[0-9]+\.[0-9]+-beta\.[0-9]+$/.test(v))process.exit(1)"
+      - run: npm ci --ignore-scripts
+      - run: npm test
+      - run: npm run pack:check
+      - run: npm publish --access public --tag beta
